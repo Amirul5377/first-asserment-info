@@ -1,0 +1,41 @@
+
+    body{
+        background-color: darkslategrey;
+    }
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px;
+}
+ nav ul li{
+    list-style: none;
+ }
+nav li a{
+    text-decoration: none;
+    font-size: 20px;
+}
+.btn-primary{background-color: mediumblue;
+font-weight: bold;
+color: white;
+border-radius: 5px;
+padding: 10px 25px ;
+border:none;
+margin: 20px;
+
+}
+.logo-primary{
+     font-weight: 900;
+    color: mediumblue;
+}
+div{
+    text-align: center;
+}
+.banner{
+    margin:0 35px 0 20px;
+}
+.header{
+    background-image:url('../B12A01-landing-launchpad/Assets/Hero-bg.png');
+    max-width: 2000px;
+    margin-top: 20px;
+}
